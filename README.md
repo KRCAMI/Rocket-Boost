@@ -3,8 +3,12 @@
 Unity 6 (URP) 환경에서 개발한 3D 로켓 시뮬레이션 및 아케이드 게임입니다. 
 유저의 조작감을 극대화하기 위해 프레임 독립적인 물리 연산(Rigidbody)과 정교한 충돌 판정 시스템을 구현했습니다.
 
+## 🎮 게임 플레이 (Download)
+👉 **[Rocket Boost 최신 버전 다운로드 (Windows)](https://github.com/KRCAMI/Rocket-Boost/releases/latest)**
+* 압축 해제 후 `.exe` 파일을 실행하세요. (`Space`: 부스터 / `A, D`: 회전)
+
 ## 플레이 화면
-<img width="1919" height="1079" alt="스크린샷 2026-10-22 070946" src="https://github.com/user-attachments/assets/dd3af8f4-e34a-4ba3-9c61-d2aea8244ec4" />
+![Rocket Boost Gameplay](https://github.com/user-attachments/assets/348c7e7a-5463-4e4e-9f82-d9596cbdca46)
 
 ##  개발 환경 및 기술 스택
 * **Engine:** Unity 6.3 LTS (6000.3.10f1) - Universal Render Pipeline (URP)
@@ -24,3 +28,4 @@ Unity 6 (URP) 환경에서 개발한 3D 로켓 시뮬레이션 및 아케이드 
    
 4. QuitApplication.cs (종료)
    * 빌드 환경에서의 게임 종료 및 디버그 단축키 처리
+   * 
