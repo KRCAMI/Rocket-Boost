@@ -8,7 +8,7 @@ Unity 6 (URP) 환경에서 개발한 3D 로켓 시뮬레이션 및 아케이드 
 * 압축 해제 후 `.exe` 파일을 실행하세요. (`Space`: 부스터 / `A, D`: 회전)
 
 ## 플레이 화면
-![Rocket Boost Gameplay](https://github.com/user-attachments/assets/348c7e7a-5463-4e4e-9f82-d9596cbdca46)
+https://github.com/user-attachments/assets/348c7e7a-5463-4e4e-9f82-d9596cbdca46
 
 ##  개발 환경 및 기술 스택
 * **Engine:** Unity 6.3 LTS (6000.3.10f1) - Universal Render Pipeline (URP)
