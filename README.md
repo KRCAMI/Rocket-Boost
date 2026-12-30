@@ -16,15 +16,15 @@ https://github.com/user-attachments/assets/348c7e7a-5463-4e4e-9f82-d9596cbdca46
 
 ## 핵심 구현 기능 (`Assets/Scripts`)
 1. Movement.cs (로켓 물리 제어)
-   Rigidbody.AddRelativeForce를 활용한 로켓 추력(Thrust) 구현
-   freezeRotation 좌우 회전 시 물리 엔진의 회전 간섭을 제어
+   * Rigidbody.AddRelativeForce를 활용한 로켓 추력(Thrust) 구현
+   * freezeRotation 좌우 회전 시 물리 엔진의 회전 간섭을 제어
    
 2. CollisionHandler.cs (충돌 판정 및 상태 전이)
-   Switch문과 태그(Friendly, Finish) 기반의 명확한 충돌 분기 처리
-   충돌 및 클리어 시 파티클(Particle System)·오디오 피드백 연동 및 SceneManager를 통한 스테이지 전환
+   * Switch문과 태그(Friendly, Finish) 기반의 명확한 충돌 분기 처리
+   * 충돌 및 클리어 시 파티클(Particle System)·오디오 피드백 연동 및 SceneManager를 통한 스테이지 전환
    
 3. Oscillator.cs (동적 장애물 구현)
-   Mathf.Sin와 Time.time을 활용하여 지정된 이동 벡터 구간을 부드럽게 왕복하는 장애물 로직 구현
+   * Mathf.Sin와 Time.time을 활용하여 지정된 이동 벡터 구간을 부드럽게 왕복하는 장애물 로직 구현
    
 4. QuitApplication.cs (종료)
    * 빌드 환경에서의 게임 종료 및 디버그 단축키 처리
